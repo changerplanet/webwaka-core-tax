@@ -1,0 +1,12 @@
+{
+  "moduleId": "webwaka-core-tax",
+  "class": "core",
+  "version": "0.1.0",
+  "capabilities": [],
+  "dependencies": [],
+  "metadata": {
+    "name": "Tax",
+    "description": "Core module for tax calculation and compliance",
+    "owner": "WebWaka Core Team"
+  }
+}
